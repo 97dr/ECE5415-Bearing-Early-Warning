@@ -1,0 +1,7 @@
+data/
+results/bearing_features/
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+*.rar
+*.zip
